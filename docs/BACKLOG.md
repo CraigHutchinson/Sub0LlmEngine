@@ -263,7 +263,8 @@ Everything left from the Basalt, fit, bench and family-review work is listed in 
 
 ## For the squad's Engines page (the Canvas front door, owner 2026-12-01)
 
-The squad's portal is to become pages inside Sub0Canvas's viewer, the next milestone for the full backbone integration ([design](https://github.com/CraigHutchinson/Sub0Squad/blob/main/docs/sessions/canvas-front-door.md), nothing built). Its
+The next milestone is the [Canvas backbone](https://github.com/CraigHutchinson/Sub0Squad/blob/main/docs/sessions/canvas-backbone-adoption.md), which includes the Canvas viewer as the backbone of the portal view: the squad's portal is to become
+pages inside Sub0Canvas's viewer ([design](https://github.com/CraigHutchinson/Sub0Squad/blob/main/docs/sessions/canvas-front-door.md), nothing built). Its
 Engines page draws one **neutral telemetry snapshot**: every field optional, "not reported" and never zero, and a new inference option is an adapter in C++ with
 no page change. A server-specific table is an optional section of that snapshot.
 
