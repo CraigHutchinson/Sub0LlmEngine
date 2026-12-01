@@ -261,6 +261,19 @@ Decided in the family review: [reviews/2026-11-24-family-responsibilities.md](re
 
 Everything left from the Basalt, fit, bench and family-review work is listed in [sessions/basalt-engine-start-and-followups.md](sessions/basalt-engine-start-and-followups.md); the `start` command is on branch `wip/engine-start` (issue 4), Basalt 0.5.7 is issue 5.
 
+## For the squad's Engines page (the Canvas front door, owner 2026-12-01)
+
+The squad's portal is to become pages inside Sub0Canvas's viewer, the next milestone for the full backbone integration ([design](https://github.com/CraigHutchinson/Sub0Squad/blob/main/docs/sessions/canvas-front-door.md), nothing built). Its
+Engines page draws one **neutral telemetry snapshot**: every field optional, "not reported" and never zero, and a new inference option is an adapter in C++ with
+no page change. A server-specific table is an optional section of that snapshot.
+
+* **[Issue 2](https://github.com/CraigHutchinson/Sub0LlmEngine/issues/2), the portal data contract,** is this engine's part: a per-backend knob descriptor,
+  parallel slots and each slot's context share, VRAM and RAM. Shape it so those map onto the neutral snapshot without a backend pretending to have another's
+  fields.
+* **The provider's HTTP server** is planned on Sub0Fabric's `transport` (W4), with the squad's own server first. Keep this engine's front behind the shared seam
+  (follow-up 7, "HTTP seam"), and see that design's section 3.4 for the browser rules a page that can send commands needs.
+* **The tuning page:** the design does not plan moving it into the shared viewer. If that is wanted later, it would be an extension of the same shell.
+
 ## Parked decisions (resolve at a follow-up; the engine works without them)
 
 - **HTTP/2** (new requirement, add where viable): Beast is HTTP/1.1 only. Cheapest path: nghttp2 behind the `net` seam, h2c
